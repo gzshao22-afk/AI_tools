@@ -1,5 +1,6 @@
 {
   "enabledCssSnippets": [
     "letter-lists"
-  ]
+  ],
+  "showRibbon": true
 }
